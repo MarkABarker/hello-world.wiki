@@ -1,1 +1,1 @@
-Welcome to the hello-world wiki!
+* [Getting Started](Getting Started)
