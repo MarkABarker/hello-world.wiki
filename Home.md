@@ -1,1 +1,1 @@
-* [Getting Started](Getting Started)
+This is the home page
